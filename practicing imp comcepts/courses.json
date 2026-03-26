@@ -1,0 +1,8 @@
+{
+  "users": [
+    {"id": 1, "completed": ["Python Basics", "OOP"]},
+    {"id": 2, "completed": ["Python Basics", "Data Structures"]},
+    {"id": 3, "completed": ["OOP", "Algorithms"]},
+    {"id": 4, "completed": ["Python Basics", "OOP", "ML"]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "users": [
+    {"id": 1, "liked_pages": ["Python", "AI"]},
+    {"id": 2, "liked_pages": ["Python", "ML", "Data Science"]},
+    {"id": 3, "liked_pages": ["AI", "Robotics"]},
+    {"id": 4, "liked_pages": ["Python", "AI", "ML"]}
+  ]
+}

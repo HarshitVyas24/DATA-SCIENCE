@@ -1,0 +1,8 @@
+{
+  "users": [
+    {"id": 1, "skills": ["Python", "ML"]},
+    {"id": 2, "skills": ["Python", "Backend"]},
+    {"id": 3, "skills": ["ML", "Data Science"]},
+    {"id": 4, "skills": ["Python", "ML", "DevOps"]}
+  ]
+}

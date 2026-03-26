@@ -1,0 +1,10 @@
+{
+  "users": [
+    {"id": 1, "friends": [2, 3]},
+    {"id": 2, "friends": [1, 4, 5]},
+    {"id": 3, "friends": [1, 4]},
+    {"id": 4, "friends": [2, 3]},
+    {"id": 5, "friends": [2]}
+  ]
+}
+

@@ -1,0 +1,10 @@
+backend/service-key.json
+.venv/
+__pycache__/
+node_modules/
+.ipynb_checkpoints/
+venv/
+02_Numpy/NumpyHandbook.pdf
+03_Pandas/Pandas-Handbook.pdf
+04_Matplotlib/DataVisualization.pdf
+05_Web Scraping/Web Scraping Handbook.pdf
